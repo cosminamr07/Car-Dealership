@@ -1,0 +1,88 @@
+.manager-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f1f3f5;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .manager-container h1 {
+    text-align: center;
+    color: #212529;
+    margin-bottom: 30px;
+  }
+  
+  .manager-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .manager-table th,
+  .manager-table td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #dee2e6;
+  }
+  
+  .manager-table th {
+    background-color: #343a40;
+    color: white;
+    font-weight: 500;
+  }
+  
+  .manager-table tr:hover {
+    background-color: #f8f9fa;
+  }
+  
+  .manager-table td:last-child button {
+    margin: 0 5px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .manager-table .accept-button {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .manager-table .reject-button {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .manager-table .accept-button:hover {
+    background-color: #218838;
+  }
+  
+  .manager-table .reject-button:hover {
+    background-color: #c82333;
+  }
+  
+  .no-offers {
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+    color: #6c757d;
+  }
+  
+
+  .test-drive-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+}
+.test-drive-card:hover {
+  transform: translateY(-4px);
+}

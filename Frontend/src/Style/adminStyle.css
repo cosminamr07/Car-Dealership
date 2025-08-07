@@ -1,0 +1,113 @@
+.admin-container {
+  font-family: Arial, sans-serif;
+  width: 50%;
+
+}
+
+.form-container {
+  background: #f9f9f9;
+  padding: 20px;
+  width: 80%;
+  margin-bottom: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  margin-bottom: 10px;
+  color: #333;
+  margin-left: 20px;
+
+}
+
+.form-container input {
+  display: block;
+  width: 50%;
+  padding: 10px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-container button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-left: 50px;
+
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #45a049;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 18px;
+  text-align: left;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 0px 10px rgba(160, 48, 48, 0.1);
+}
+
+.user-table th, .user-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.user-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.user-table tr {
+  background-color: #ece4e4;
+}
+
+.user-table tr:hover {
+  background-color: #ddd;
+  transition: 0.3s;
+}
+
+
+
+.car-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 18px;
+  text-align: left;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 0px 10px rgba(160, 48, 48, 0.1);
+}
+
+.car-table th, .car-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.car-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.car-table tr {
+  background-color: #ece4e4;
+}
+
+.car-table tr:hover {
+  background-color: #ddd;
+  transition: 0.3s;
+}
